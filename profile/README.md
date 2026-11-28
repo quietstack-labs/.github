@@ -4,19 +4,20 @@ Spreadsheet templates, printable planners, personal playbooks, and AI/MCP automa
 
 > **Cyber Week:** 40% off core kits with code `CYBER40` (through Dec 2, 2026) — applied automatically where tagged below.
 
-## Live Products (18)
+## Live Products (19)
 
 ### Planners, Finance & Life Systems
 | Product | Price | Buy |
 |---|---|---|
 | [2027 Life & Money Planner](https://quietstack-labs.github.io/planner-2027/) | $9 | [Gumroad](https://playmaster72.gumroad.com/l/planner-2027?offer_code=CYBER40) |
 | [Holiday Gift & Budget Planner 2026](https://quietstack-labs.github.io/holiday-planner-2026/) | $7 | [Gumroad](https://playmaster72.gumroad.com/l/holiday-planner-2026?offer_code=CYBER40) |
-| [Freelancer 1099 Tax Organizer 2026](https://quietstack-labs.github.io/tax-organizer-2026/) | $12 | [Gumroad](https://playmaster72.gumroad.com/l/tax-organizer-2026) |
-| [Wedding Planner & Budget Kit 2027](https://quietstack-labs.github.io/wedding-planner-2027/) | $12 | [Gumroad](https://playmaster72.gumroad.com/l/wedding-planner-2027) |
-| [Rental Property Income & Expense Tracker 2027](https://quietstack-labs.github.io/landlord-tracker-2027/) | $14 | [Gumroad](https://playmaster72.gumroad.com/l/landlord-tracker-2027) |
-| [Meal Planner & Grocery Budget 2027](https://quietstack-labs.github.io/meal-planner-2027/) | $9 | [Gumroad](https://playmaster72.gumroad.com/l/meal-planner-2027) |
-| [FateCard 2027 — Monthly Love & Wealth Playbook](https://quietstack-labs.github.io/fatecard-2027/) | $12 | [Gumroad](https://playmaster72.gumroad.com/l/fatecard-2027) |
-| [LoveCode 2027 — Dating, Attachment & Chemistry Playbook](https://quietstack-labs.github.io/lovecode-2027/) | $9 | [Gumroad](https://playmaster72.gumroad.com/l/lovecode-2027) |
+| [Freelancer 1099 Tax Organizer 2026](https://quietstack-labs.github.io/tax-organizer-2026/) | $12 | [Gumroad](https://playmaster72.gumroad.com/l/tax-organizer-2026?offer_code=CYBER40) |
+| [Wedding Planner & Budget Kit 2027](https://quietstack-labs.github.io/wedding-planner-2027/) | $12 | [Gumroad](https://playmaster72.gumroad.com/l/wedding-planner-2027?offer_code=CYBER40) |
+| [Rental Property Income & Expense Tracker 2027](https://quietstack-labs.github.io/landlord-tracker-2027/) | $14 | [Gumroad](https://playmaster72.gumroad.com/l/landlord-tracker-2027?offer_code=CYBER40) |
+| [Meal Planner & Grocery Budget 2027](https://quietstack-labs.github.io/meal-planner-2027/) | $9 | [Gumroad](https://playmaster72.gumroad.com/l/meal-planner-2027?offer_code=CYBER40) |
+| [FateCard 2027 — Monthly Love & Wealth Playbook](https://quietstack-labs.github.io/fatecard-2027/) | $12 | [Gumroad](https://playmaster72.gumroad.com/l/fatecard-2027?offer_code=CYBER40) |
+| [LoveCode 2027 — Dating, Attachment & Chemistry Playbook](https://quietstack-labs.github.io/lovecode-2027/) | $9 | [Gumroad](https://playmaster72.gumroad.com/l/lovecode-2027?offer_code=CYBER40) |
+| [RaiseCode 2027 — Salary Negotiation & Counter-Offer Playbook Kit](https://quietstack-labs.github.io/raisecode-2027/) | $12 | [Gumroad](https://playmaster72.gumroad.com/l/raisecode-2027?offer_code=CYBER40) |
 
 ### Developer, Business & AI/MCP Kits
 | Product | Price | Buy |
