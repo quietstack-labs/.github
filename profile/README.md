@@ -18,6 +18,7 @@ Spreadsheet templates, printable planners, personal playbooks, and AI/MCP automa
 | [FateCard 2027 — Monthly Love & Wealth Playbook](https://quietstack-labs.github.io/fatecard-2027/) | $12 | [Gumroad](https://playmaster72.gumroad.com/l/fatecard-2027?offer_code=CYBER40) |
 | [LoveCode 2027 — Dating, Attachment & Chemistry Playbook](https://quietstack-labs.github.io/lovecode-2027/) | $9 | [Gumroad](https://playmaster72.gumroad.com/l/lovecode-2027?offer_code=CYBER40) |
 | [RaiseCode 2027 — Salary Negotiation & Counter-Offer Playbook Kit](https://quietstack-labs.github.io/raisecode-2027/) | $12 | [Gumroad](https://playmaster72.gumroad.com/l/raisecode-2027?offer_code=CYBER40) |
+| [GlowCode 2027 — 90-Day Visual Aura & Body Recomp Playbook Kit](https://quietstack-labs.github.io/glowcode-2027/) | $12 | [Gumroad](https://playmaster72.gumroad.com/l/glowcode-2027?offer_code=CYBER40) |
 
 ### Developer, Business & AI/MCP Kits
 | Product | Price | Buy |
